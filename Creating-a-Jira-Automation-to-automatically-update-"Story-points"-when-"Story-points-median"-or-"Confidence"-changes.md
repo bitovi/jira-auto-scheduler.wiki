@@ -81,5 +81,7 @@ Finally, click `Update` and `toggle` on the automation.
 
 > ![Rule_builder_-_Automation_-_Jira](https://github.com/user-attachments/assets/9031468f-1886-4ff2-8142-535411000dc8)
 
+## Customizing
 
+Checkout the endpoint documentation for additional customization possibilities. 
 
