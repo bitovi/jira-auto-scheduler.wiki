@@ -83,5 +83,15 @@ Finally, click `Update` and `toggle` on the automation.
 
 ## Customizing
 
-Checkout the endpoint documentation for additional customization possibilities. 
+Checkout the [endpoint documentation](https://github.com/bitovi/jira-auto-scheduler/wiki/POST--adjusted%E2%80%90story%E2%80%90points) for additional customization possibilities. 
 
+## Troubleshooting
+
+You can test the request on its own within Jira by:
+
+1. Clicking on the `Send web request` action
+2. Clicking the `Validate your web request configuration` details control
+3. Entering the key of an issue that has the median and confidence fields specified.
+4. Clicking `Validate` and exploring the response.
+
+![Rule_builder_-_Automation_-_Jira](https://github.com/user-attachments/assets/eb669ac8-5dd7-4030-b450-b75ef6b4c8fd)
