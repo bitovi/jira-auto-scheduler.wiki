@@ -13,15 +13,15 @@ The best way to do this is to:
 3. Search for your custom fields.
 
 
-![Custom_fields_-_Jira](https://github.com/user-attachments/assets/ac2ee508-d275-40fe-b702-31ecc5a95839)
+> ![Custom_fields_-_Jira](https://github.com/user-attachments/assets/ac2ee508-d275-40fe-b702-31ecc5a95839)
 
 Once you find your custom field, open the `...` menu and click `Edit details`:
 
-![Custom_fields_-_Jira](https://github.com/user-attachments/assets/050bba6a-551d-4737-acaa-8a81ecd5706d)
+> ![Custom_fields_-_Jira](https://github.com/user-attachments/assets/050bba6a-551d-4737-acaa-8a81ecd5706d)
 
 The URL will have the id.  For example, this instance's "Story points median" field id is `10070`:
 
-![Edit_Custom_Field_-_Details_-_Jira_and_Editing_Creating_a_Jira_Automation_to_automatically_update__Story_points__when__Story_points_median__or__Confidence__changes_·_bitovi_jira-auto-scheduler_Wiki](https://github.com/user-attachments/assets/a1055adb-c837-49f8-b9aa-c75b1e96feab)
+> ![Edit_Custom_Field_-_Details_-_Jira_and_Editing_Creating_a_Jira_Automation_to_automatically_update__Story_points__when__Story_points_median__or__Confidence__changes_·_bitovi_jira-auto-scheduler_Wiki](https://github.com/user-attachments/assets/a1055adb-c837-49f8-b9aa-c75b1e96feab)
 
 ## Step 2: 
 
