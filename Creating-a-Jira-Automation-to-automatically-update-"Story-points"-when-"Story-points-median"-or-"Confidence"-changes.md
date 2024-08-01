@@ -2,6 +2,12 @@ Once teams have established plans, they still want to be able to adjust their ep
 
 This is possible with a Jira Automation.  This will guide you through creating the automation.
 
+There are three steps to get it working:
+
+- Identifying your custom field ids
+- Import the automation rule
+- Adjust the rule to match your fields
+
 ## Step 1: Identifying your custom field ids
 
 Jira automations reference custom fields by their IDs, not their name. So if you created custom fields for "Story points median" and "Story points confidence", you will need to find their field id.
@@ -70,3 +76,10 @@ Replace the existing custom field numbers (`customfield_10070` and `customfield_
   "riskThreshold": 80
 }
 ```
+
+Finally, click `Update` and `toggle` on the automation.
+
+> ![Rule_builder_-_Automation_-_Jira](https://github.com/user-attachments/assets/9031468f-1886-4ff2-8142-535411000dc8)
+
+
+
