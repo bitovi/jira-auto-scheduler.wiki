@@ -25,13 +25,48 @@ The URL will have the id.  For example, this instance's "Story points median" fi
 
 Repeat this process for both the median and confidence custom fields.
 
-## Step 2: Create the automation.
+## Step 2: Import the automation rule
+
+The easiest way to create the automation is to download the following automation and upload it to Jira.
+
+First, click the following link to download the `Adjust Story Points` automation rule:
 
 [automation-rule-20860138-202408010246.json](https://github.com/user-attachments/files/16449321/automation-rule-20860138-202408010246.json)
 
+Next, in your `System` settings, find the `Global Automation` page:
 
+> ![Rules_-_Automation_-_Jira](https://github.com/user-attachments/assets/075f4dbf-6afa-4241-ab60-269c990dc2fd)
 
+Click the `Import rules` button within the `...` menu:
 
+![Rules_-_Automation_-_Jira](https://github.com/user-attachments/assets/bb553b3e-ee61-4db1-ab98-50584fa661a7)
 
+Drag and drop or click the button to upload the automation:
 
+> ![image](https://github.com/user-attachments/assets/ac280c14-0897-4be7-a74c-ce7a1f8ffee5)
 
+Check the `Adjust Story Points` rule.  Optionally limit it to specific projects.
+
+> ![Rules_-_Automation_-_Jira](https://github.com/user-attachments/assets/bb6005c7-4a4d-4ee8-a324-239a1dd1f1ad)
+
+## Step 3: Adjust the rule to match your fields
+
+The rule needs to be edited to work in your Jira instance. Specifically, it needs to be updated with your custom field ids.
+
+To edit the rule, click the `Adjust Story Points"=` link:
+
+> ![Rules_-_Automation_-_Jira](https://github.com/user-attachments/assets/078bf1ee-1648-4c57-a372-143b3d0eb5de)
+
+Find the custom field identifiers by clicking the `Then: Send web request` action and locating the `Custom data` textbox:
+
+> ![Rule_builder_-_Automation_-_Jira](https://github.com/user-attachments/assets/023c9079-4519-4df7-a940-1f909e49defd)
+
+Replace the existing custom field numbers (`customfield_10070` and `customfield_10069`) with your custom field numbers.  The JSON / mustache code looks like:
+
+```json
+{
+  "storyPointsMedian": {{issue.fields.customfield_10070}},
+  "storyPointsConfidence": {{issue.fields.customfield_10069}},
+  "riskThreshold": 80
+}
+```
