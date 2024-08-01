@@ -23,7 +23,13 @@ The URL will have the id.  For example, this instance's "Story points median" fi
 
 > ![Edit_Custom_Field_-_Details_-_Jira_and_Editing_Creating_a_Jira_Automation_to_automatically_update__Story_points__when__Story_points_median__or__Confidence__changes_·_bitovi_jira-auto-scheduler_Wiki](https://github.com/user-attachments/assets/a1055adb-c837-49f8-b9aa-c75b1e96feab)
 
-## Step 2: 
+Repeat this process for both the median and confidence custom fields.
+
+## Step 2: Create the automation.
+
+[automation-rule-20860138-202408010246.json](https://github.com/user-attachments/files/16449321/automation-rule-20860138-202408010246.json)
+
+
 
 
 
