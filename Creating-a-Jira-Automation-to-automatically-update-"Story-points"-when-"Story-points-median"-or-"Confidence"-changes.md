@@ -8,6 +8,11 @@ There are three steps to get it working:
 - Import the automation rule
 - Adjust the rule to match your fields
 
+At the end of this page you will find:
+
+- Customizing
+- Troubleshooting
+
 ## Step 1: Identifying your custom field ids
 
 Jira automations reference custom fields by their IDs, not their name. So if you created custom fields for "Story points median" and "Story points confidence", you will need to find their field id.
