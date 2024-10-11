@@ -1,11 +1,10 @@
-The `https://auto-scheduler.bitovi-jira.com/adjusted‐story‐points` endpoint takes a "median estimate" and "confidence" and returns how much the estimate should be adjusted to account for risk.
+The `https://auto-scheduler.bitovi-jira.com/tag-to-dates` endpoint takes a string tag and returns date information about it.
 
 Example POST body:
 
 ```json
 {
-  "storyPointsMedian": 10,
-  "storyPointsConfidence": 20
+  "tag": "my-tag-25.Q2.T1"
 }
 ```
 
@@ -13,10 +12,8 @@ Example response:
 
 ```json
 {
-  "adjustedStoryPoints": 26.44653598619911,
-  "extraStoryPoints": 16.44653598619911,
-  "roundedExtraStoryPoints": 16,
-  "roundedAdjustedStoryPoints": 26
+  "isoDate": "2025-04-01T05:00:00.000Z",
+  "isoDay": "2025-04-01"
 }
 ```
 
@@ -25,15 +22,16 @@ Example response:
 
 ## Required Params
 
-- __storyPointsMedian__ `Number` - The median number of story points. Needs to be 0 or higher.
-- __storyPointsConfidence__ `Number` - The confidence on the median estimate. Needs to be between 0 and 100 inclusive.
+- __tag__ `String` - A string value that ends in `YY.QQ` or `YY.QQ.TT`. 
 
-## Optional Parameters 
-- __riskThreshold__ `Number` - The percentage of outcomes you want the `adjustedStoryPoints` to account for.  Defaults to 80%.
+Examples:
+
+- `foo-25.Q1` represents Q1 2025.  
+- `foo-25.Q1.T2` represents the second half of Q1 2025.
+
 
 ## Return values
 
-- __adjustedStoryPoints__ `Number` - A floating point number of adjusted story points. 
-- __extraStoryPoints__ `Number` - A floating point number of the extra points added.
-- __roundedExtraStoryPoints__ `Number` - The rounded number of points added.
-- __roundedAdjustedStoryPoints__ `Number` - The rounded adjusted story points.
+- __isoDate__ `ISODATETIME` - An ISO date time string
+- __isoDay__ `ISODATE` - A ISO date string
+
